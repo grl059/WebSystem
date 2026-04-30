@@ -1,0 +1,14 @@
+.main-navigation__title {
+    color: var(--text-main);
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.main-navigation__title a {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+.main-navigation__header-nav {
+    display: block;
+}

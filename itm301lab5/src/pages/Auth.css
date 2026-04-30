@@ -1,0 +1,24 @@
+.authentication {
+    width: 90%;
+    max-width: 25rem;
+    margin: 5rem auto;
+    text-align: center;
+}
+
+.authentication h2 {
+    color: var(--text-main);
+    margin-bottom: 1rem;
+}
+
+.authentication hr {
+    border: 0;
+    height: 1px;
+    background: var(--border);
+    margin-bottom: 2rem;
+}
+
+.auth-footer {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,9 @@
+.card {
+    margin: 0;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius);
+    padding: 1rem;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
